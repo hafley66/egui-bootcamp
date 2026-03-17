@@ -1,0 +1,12 @@
+[package]
+name = "egui-bootcamp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+epaint = "0.31"
+
+[dev-dependencies]
+insta = "1"
